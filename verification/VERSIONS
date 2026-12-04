@@ -1,5 +1,5 @@
 lean=leanprover/lean4:v4.36.0
-aeneas=0c19cd5bff9298565362c6ca9c4f48a29033a0e9
-charon=5a2a17bd531850a9134adfa285eb50e156cd6e06
-verus=0.2026.11.22.1ce6a59
+aeneas=bdd300bddcc9704c6c46273d38478ed30af1c5f3
+charon=c15e066e00d7e4968a743d5095aa8e14e5a7c530
+verus=0.2026.11.29.f823b28
 verus_rust_toolchain=1.100.0-x86_64-unknown-linux-gnu

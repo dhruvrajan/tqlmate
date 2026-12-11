@@ -19,8 +19,8 @@ if [[ -f "$VERSIONS_FILE" ]]; then
   VERUS_VERSION="${VERUS_VERSION:-$(grep -E '^verus=' "$VERSIONS_FILE" | cut -d= -f2)}"
   VERUS_RUST_TOOLCHAIN="${VERUS_RUST_TOOLCHAIN:-$(grep -E '^verus_rust_toolchain=' "$VERSIONS_FILE" | cut -d= -f2)}"
 fi
-VERUS_VERSION="${VERUS_VERSION:-0.2026.11.29.f823b28}"
-VERUS_RUST_TOOLCHAIN="${VERUS_RUST_TOOLCHAIN:-1.100.0-x86_64-unknown-linux-gnu}"
+VERUS_VERSION="${VERUS_VERSION:-0.2026.12.06.d8ac11a}"
+VERUS_RUST_TOOLCHAIN="${VERUS_RUST_TOOLCHAIN:-1.100.1-x86_64-unknown-linux-gnu}"
 VERUS_RLIMIT="${VERUS_RLIMIT:-80}"
 
 # Official release asset for the pinned version (Linux x86_64).

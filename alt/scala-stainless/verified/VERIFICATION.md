@@ -10,7 +10,7 @@ Verified subset: `verified/src/tqlmate/core/{Codes,Pure,Lemmas}.scala`.
 STAINLESS_HOME=/path/to/stainless-dotty-standalone ./alt/scala-stainless/scripts/verify.sh
 ```
 
-Pin: Stainless **0.10.4** (`stainless-dotty-standalone`).
+Pin: Stainless **0.11.5** (`stainless-dotty-standalone`).
 
 ## Results (this checkout)
 
@@ -18,12 +18,12 @@ See [`stainless-report.txt`](stainless-report.txt). Summary from the last local 
 
 | Metric | Value |
 | --- | --- |
-| VCs | **158 valid / 158 total** |
+| VCs | **141 valid / 141 total** |
 | Invalid | 0 |
 | Unknown / timeout | 0 |
 | `@extern` in verified sources | **none** |
 | Solver time (warm cache) | ~0.1–0.5 s |
-| Wall clock (compile + verify) | ~7 s |
+| Wall clock (compile + verify) | ~7–13 s |
 
 ## What is proved (mirrors Verus / Lean CoreProperties)
 

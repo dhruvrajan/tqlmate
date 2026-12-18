@@ -26,7 +26,7 @@ Stainless-verifiable Scala 3 subset, with a thin CLI that uses the official
 ./scripts/verify.sh
 ```
 
-Expect **158/158** VCs valid (see `verified/stainless-report.txt`).
+Expect **141/141** VCs valid (see `verified/stainless-report.txt`).
 
 ## Run (JVM)
 

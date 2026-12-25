@@ -21,7 +21,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: alt/scala-stainless/.stainless
-          key: stainless-0.11.5-${{ runner.os }}
+          key: stainless-0.11.6-${{ runner.os }}
       - name: Verify core
         run: |
           chmod +x alt/scala-stainless/scripts/verify.sh

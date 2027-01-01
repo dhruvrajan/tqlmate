@@ -1,7 +1,7 @@
 # tqlmate
 
 dbmate-style migration CLI for TypeDB 3.x. Behaviour tracks
-[dbmate v2.38.2](https://github.com/amacneil/dbmate/releases/tag/v2.38.2)
+[dbmate v2.39.0](https://github.com/amacneil/dbmate/releases/tag/v2.39.0)
 where it maps cleanly onto TypeDB (multi-section files; no `--migration-lock` /
 `--migration-application-name`).
 

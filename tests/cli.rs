@@ -131,3 +131,12 @@ fn argv_env_pairs() {
     let cli = parse(&["-e", "FOO=bar", "-e", "BAZ=qux", "status"]);
     assert_eq!(cli.env, vec!["FOO=bar", "BAZ=qux"]);
 }
+
+#[test]
+fn argv_env_file_equals_form() {
+    // dbmate #912: `--env-file=path` (clap accepts `--long=value` by default).
+    let cli = parse(&["--env-file=.env.ci", "status"]);
+    assert_eq!(cli.env_file, PathBuf::from(".env.ci"));
+    let spaced = parse(&["--env-file", ".env.local", "status"]);
+    assert_eq!(spaced.env_file, PathBuf::from(".env.local"));
+}
